@@ -4,6 +4,15 @@ API REST para gestionar **aprendices (trainees)** del SENA. Está construida con
 
 > Esta es una implementación propia. No es una copia del repositorio de otro compañero.
 
+## Demo en producción
+
+- API: <https://taller1-api-aprendices.onrender.com>
+- Documentación Swagger: <https://taller1-api-aprendices.onrender.com/docs>
+- Documentación ReDoc: <https://taller1-api-aprendices.onrender.com/redoc>
+- Estado del servicio: <https://taller1-api-aprendices.onrender.com/health>
+
+> El servicio está desplegado desde el repositorio <https://github.com/Quesadillammm/taller1-api-aprendices>, en la cuenta de Render del autor.
+
 ## Características
 
 - CRUD completo de aprendices: crear, listar, consultar, actualizar y eliminar.
