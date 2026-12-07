@@ -1,0 +1,9 @@
+[project]
+name = "taller1-api-aprendices"
+version = "1.0.0"
+description = "API REST de aprendices con FastAPI y MongoDB"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

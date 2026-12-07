@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: taller1-api-aprendices
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB
+        value: taller1_api
+      - key: CORS_ORIGINS
+        value: "*"

@@ -1,0 +1,15 @@
+# Entorno de Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Variables de entorno con credenciales
+.env
+
+# Editores
+.vscode/
+.idea/
+.DS_Store
