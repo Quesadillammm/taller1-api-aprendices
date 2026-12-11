@@ -39,4 +39,7 @@ def inicio() -> dict[str, str]:
 
 @app.get("/health", tags=["Salud"], summary="Estado del servicio")
 def salud() -> dict[str, str]:
-    return {"estado": "ok"}
+    return {
+        "estado": "ok",
+        "almacenamiento": "mongodb" if settings.mongodb_uri else "memoria",
+    }

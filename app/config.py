@@ -9,9 +9,9 @@ class Settings:
     def __init__(self) -> None:
         self.app_name = getenv("APP_NAME", "API de Aprendices - Taller 1")
         self.mongodb_uri = getenv("MONGODB_URI", "").strip()
-        self.mongodb_db = getenv("MONGODB_DB", "taller1_api").strip()
+        self.mongodb_db = getenv("MONGODB_DB", "").strip() or "taller1_api"
         origins = getenv("CORS_ORIGINS", "*")
-        self.cors_origins = [origin.strip() for origin in origins.split(",") if origin.strip()]
+        self.cors_origins = [origin.strip() for origin in origins.split(",") if origin.strip()] or ["*"]
 
 
 @lru_cache

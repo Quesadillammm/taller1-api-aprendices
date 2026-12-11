@@ -4,7 +4,9 @@
 def test_health(client):
     response = client.get("/health")
     assert response.status_code == 200
-    assert response.json() == {"estado": "ok"}
+    body = response.json()
+    assert body["estado"] == "ok"
+    assert body["almacenamiento"] in {"memoria", "mongodb"}
 
 
 def test_crear_y_consultar(client, trainee_payload):
